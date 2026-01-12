@@ -1,0 +1,24 @@
+.up {
+    background: #EEECEF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    section {
+        width: 1400px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 35px 0px;
+        font-size: 19px;
+
+        ul {
+            display: flex;
+            gap: 25px;
+            text-transform: capitalize;
+            li {
+                cursor: pointer;
+            }
+        }
+    }
+}

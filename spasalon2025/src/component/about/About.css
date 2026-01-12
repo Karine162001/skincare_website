@@ -1,0 +1,49 @@
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 0px;
+
+    section {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        grid-template-rows: auto 700px;
+        gap: 35px 25px;
+
+        h3 {
+            font-size: 45px;
+            grid-column: 1 / 3;
+        }
+
+        .randomImg {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+
+            .item {
+                height: 100%;
+                background-size: 500% 100% !important;
+                border-radius: 15px;
+            }
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 50px;
+
+            p {
+                font-weight: 550;
+                font-size: 45px;
+            }
+
+            span {
+                font-size: 23px;
+                line-height: 35px;
+            }
+
+        }
+    }
+}
